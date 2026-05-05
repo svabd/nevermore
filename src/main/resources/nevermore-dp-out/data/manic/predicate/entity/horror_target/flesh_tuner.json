@@ -1,0 +1,16 @@
+[
+  {
+    "condition": "minecraft:inverted",
+    "term": {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "team": "sanguine.flesh_tuner"
+      }
+    }
+  },
+  {
+    "condition": "minecraft:reference",
+    "name": "manic:entity/horror_target/normal"
+  }
+]

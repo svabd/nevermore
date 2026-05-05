@@ -1,0 +1,1 @@
+{"parent":"nucleus:root","criteria":{"requirement":{"trigger":"minecraft:slept_in_bed"}},"rewards":{"function":"nucleus:entity/player/sleep/main"},"requirements":[["requirement"]]}

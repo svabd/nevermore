@@ -1,0 +1,1 @@
+{"random_sequence":"minecraft:entities/piglin_brute","pools":[{"rolls":{"min":0,"max":1},"entries":[{"type":"minecraft:loot_table","name":"manic:items/sunstone","functions":[{"function":"minecraft:looting_enchant","count":{"min":0,"max":1}}]}]}],"__smithed__":{"rules":[{"type":"append","target":"pools","source":{"type":"reference","path":"pools[0]"}}]}}

@@ -1,0 +1,14 @@
+execute if data storage nucleus:storage root.temp.block{CustomName:'{"translate":"block.manic.podium.name","font":"manic:technical"}'} run function manic:entity/player/sanity/display/main
+execute if data storage nucleus:storage root.temp.block{CustomName:'{"translate":"block.manic.blackstone_stalker.name","font":"manic:technical"}'} run function manic:entity/player/sanity/display/main
+execute if data storage nucleus:storage root.temp.block{CustomName:'{"translate":"block.manic.gate_trap.name","font":"manic:technical"}'} run function manic:entity/player/sanity/display/main
+execute if data storage nucleus:storage root.temp.block{CustomName:'{"translate":"block.manic.spike_trap.name","font":"manic:technical"}'} run function manic:entity/player/sanity/display/main
+execute if data storage nucleus:storage root.temp.block{CustomName:'{"translate":"block.sanguine.blood_well.name","font":"sanguine:technical"}'} run function manic:entity/player/sanity/display/main
+execute if data storage nucleus:storage root.temp.block{CustomName:'{"translate":"block.sanguine.noxious_gut.name","font":"sanguine:technical"}'} run function manic:entity/player/sanity/display/main
+execute if data storage nucleus:storage root.temp.block{CustomName:'{"translate":"block.sanguine.crimson_shrine.name","font":"sanguine:technical"}'} run function manic:entity/player/sanity/display/main
+execute if data storage nucleus:storage root.temp.block{CustomName:'{"translate":"block.jolted.coin_press.name","font":"jolted:technical"}'} run function manic:entity/player/sanity/display/main
+execute if data storage nucleus:storage root.temp.block{CustomName:'{"translate":"block.jolted.wrecker.name","font":"jolted:technical"}'} run function manic:entity/player/sanity/display/main
+execute if data storage nucleus:storage root.temp.block{CustomName:'{"translate":"block.jolted.grinding_mill.name","font":"jolted:technical"}'} run function manic:entity/player/sanity/display/main
+execute if data storage nucleus:storage root.temp.block{CustomName:'{"translate":"block.jolted.speaker.name","font":"jolted:technical"}'} run function manic:entity/player/sanity/display/main
+execute if data storage nucleus:storage root.temp.block{CustomName:'{"translate":"block.tcc.positional_anchor.name","font":"tcc:technical"}'} run function manic:entity/player/sanity/display/main
+execute if data storage nucleus:storage root.temp.block{CustomName:'{"translate":"block.tcc.soul_seer.name","font":"tcc:technical"}'} run function manic:entity/player/sanity/display/main
+execute if data storage nucleus:storage root.temp.block{CustomName:'{"translate":"block.tcc.soul_conductor.name","font":"tcc:technical"}'} run function manic:entity/player/sanity/display/main

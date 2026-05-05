@@ -1,0 +1,1 @@
+{"parent":"sanguine:technical/blood_bindings/root","criteria":{"requirement":{"trigger":"minecraft:entity_hurt_player","conditions":{"damage":{"blocked":false}}}},"rewards":{"function":"sanguine:item/blood_binding/checks/take_damage"},"requirements":[["requirement"]]}

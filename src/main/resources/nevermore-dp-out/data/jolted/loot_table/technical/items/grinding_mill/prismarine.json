@@ -1,0 +1,1 @@
+{"pools":[{"rolls":1,"entries":[{"type":"minecraft:item","name":"minecraft:prismarine_shard","functions":[{"function":"minecraft:set_count","count":{"min":1,"max":6}}]}]}],"random_sequence":"jolted:technical/items/grinding_mill/prismarine"}

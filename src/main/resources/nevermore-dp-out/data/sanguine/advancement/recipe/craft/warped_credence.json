@@ -1,0 +1,1 @@
+{"parent":"sanguine:recipes/craft/root","criteria":{"recipe_crafted":{"trigger":"minecraft:recipe_crafted","conditions":{"recipe_id":"sanguine:warped_credence"}}},"requirements":[["recipe_crafted"]],"rewards":{"function":"sanguine:item/crafted_item","loot":["sanguine:items/warped_credence"]}}

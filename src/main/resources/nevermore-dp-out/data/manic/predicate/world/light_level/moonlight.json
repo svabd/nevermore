@@ -1,0 +1,18 @@
+[
+  {
+    "condition": "minecraft:location_check",
+    "offsetY": 1,
+    "predicate": {
+      "light": {
+        "light": {
+          "min": 0,
+          "max": 4
+        }
+      }
+    }
+  },
+  {
+    "condition": "minecraft:reference",
+    "name": "nucleus:world/has_skylight"
+  }
+]
