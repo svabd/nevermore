@@ -1,1 +1,1 @@
-{"type":"minecraft:crafting_shaped","pattern":["X#X","#X#","X#X"],"key":{"#":{"tag":"jolted:tnt_ingredients"},"X":{"item":"minecraft:gunpowder"}},"result":{"item":"minecraft:tnt","count":3}}
+{"type":"minecraft:crafting_shaped","pattern":["X#X","#X#","X#X"],"key":{"#":{"tag":"jolted:tnt_ingredients"},"X":{"item":"minecraft:gunpowder"}},"result":{"count":3,"id":"minecraft:tnt"}}

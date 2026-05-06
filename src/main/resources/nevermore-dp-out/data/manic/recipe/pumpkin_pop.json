@@ -1,1 +1,1 @@
-{"type":"minecraft:crafting_shapeless","group":"insomniacs.nbt_recipe","ingredients":[{"item":"minecraft:pumpkin"},{"item":"minecraft:sugar"},{"item":"minecraft:stick"}],"result":{"item":"minecraft:knowledge_book","count":3}}
+{"type":"minecraft:crafting_shapeless","group":"insomniacs.nbt_recipe","ingredients":[{"item":"minecraft:pumpkin"},{"item":"minecraft:sugar"},{"item":"minecraft:stick"}],"result":{"count":3,"id":"minecraft:knowledge_book"}}

@@ -1,4 +1,3 @@
-
 import com.datapackconverter.DatapackConverter
 import java.io.File
 

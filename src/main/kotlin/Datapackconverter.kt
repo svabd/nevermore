@@ -1,6 +1,5 @@
 package com.datapackconverter
 
-import ConversionReport
 import java.io.File
 import java.util.zip.ZipEntry
 import java.util.zip.ZipFile
@@ -57,16 +56,16 @@ class DatapackConverter {
         if (!mcmeta.exists()) {
             println("WARNING: No pack.mcmeta found — may not be a valid datapack root.")
             report.warn(
-                msg = "No pack.mcmeta found at root.",
-                file = "C:/dev/svabd/untitled/src/main/resources/out.txt"
+                file = "pack.mcmeta",
+                msg = "No pack.mcmeta found at root."
             )
         }
         val dataDir = File(dir, "data")
         if (!dataDir.exists()) {
             println("WARNING: No 'data' folder found.")
             report.warn(
-                msg = "No 'data' directory found.",
-                file = "C:/dev/svabd/untitled/src/main/resources/out.txt"
+                file = "data/",
+                msg = "No 'data' directory found."
             )
         }
     }
@@ -182,6 +181,6 @@ class DatapackConverter {
 
 
     private fun createTempDir(prefix: String): File {
-        return kotlin.io.createTempDir(prefix)
+        return java.nio.file.Files.createTempDirectory(prefix).toFile()
     }
 }

@@ -1,7 +1,5 @@
 package com.datapackconverter
 
-import ConversionReport
-
 object FunctionConverter {
 
     fun convert(text: String, path: String, report: ConversionReport): String {

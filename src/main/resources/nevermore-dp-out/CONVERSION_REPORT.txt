@@ -2,7 +2,7 @@
   DATAPACK CONVERSION REPORT  --  1.20.4 -> 26.1.2
 ===================================================================
 
-Summary: 5125 changes applied, 742 items need manual review, 224 errors
+Summary: 5180 changes applied, 1083 items need manual review, 224 errors
 
 --- ERRORS (must fix) --------------------------------------------
   FILE: data\jolted\item_modifiers\gun\bullet_count.json
@@ -1464,6 +1464,42 @@ JSON input: [
     "condition": "mine.....
 
 --- MANUAL REVIEW REQUIRED ----------------------------------------
+  FILE: data\far_reaches\worldgen\configured_feature\grass\sparse.json
+  MANUAL REQUIRED: Feature type 'minecraft:random_patch' was removed in 26.1. Replace with 'count' + 'random_offset' placement modifier sequence.
+
+  FILE: data\far_reaches\worldgen\configured_feature\plants\blue_orchid.json
+  MANUAL REQUIRED: Feature type 'minecraft:flower' was removed in 26.1. Replace with 'count' + 'random_offset' placement modifier sequence.
+
+  FILE: data\far_reaches\worldgen\configured_feature\plants\fern.json
+  MANUAL REQUIRED: Feature type 'minecraft:flower' was removed in 26.1. Replace with 'count' + 'random_offset' placement modifier sequence.
+
+  FILE: data\far_reaches\worldgen\configured_feature\plants\fern_sparse.json
+  MANUAL REQUIRED: Feature type 'minecraft:flower' was removed in 26.1. Replace with 'count' + 'random_offset' placement modifier sequence.
+
+  FILE: data\far_reaches\worldgen\configured_feature\plants\flowers_birch.json
+  MANUAL REQUIRED: Feature type 'minecraft:flower' was removed in 26.1. Replace with 'count' + 'random_offset' placement modifier sequence.
+
+  FILE: data\far_reaches\worldgen\configured_feature\plants\flowers_tundra.json
+  MANUAL REQUIRED: Feature type 'minecraft:flower' was removed in 26.1. Replace with 'count' + 'random_offset' placement modifier sequence.
+
+  FILE: data\far_reaches\worldgen\configured_feature\plants\large_fern_sparse.json
+  MANUAL REQUIRED: Feature type 'minecraft:random_patch' was removed in 26.1. Replace with 'count' + 'random_offset' placement modifier sequence.
+
+  FILE: data\far_reaches\worldgen\configured_feature\plants\lilac.json
+  MANUAL REQUIRED: Feature type 'minecraft:random_patch' was removed in 26.1. Replace with 'count' + 'random_offset' placement modifier sequence.
+
+  FILE: data\far_reaches\worldgen\configured_feature\plants\meadow_flowers.json
+  MANUAL REQUIRED: Feature type 'minecraft:flower' was removed in 26.1. Replace with 'count' + 'random_offset' placement modifier sequence.
+
+  FILE: data\far_reaches\worldgen\configured_feature\plants\peony.json
+  MANUAL REQUIRED: Feature type 'minecraft:random_patch' was removed in 26.1. Replace with 'count' + 'random_offset' placement modifier sequence.
+
+  FILE: data\far_reaches\worldgen\configured_feature\plants\rose_bush.json
+  MANUAL REQUIRED: Feature type 'minecraft:random_patch' was removed in 26.1. Replace with 'count' + 'random_offset' placement modifier sequence.
+
+  FILE: data\far_reaches\worldgen\configured_feature\plants\sunflower.json
+  MANUAL REQUIRED: Feature type 'minecraft:random_patch' was removed in 26.1. Replace with 'count' + 'random_offset' placement modifier sequence.
+
   FILE: data\jolted\functions\block\alloy_forge\smelting\main.mcfunction
   MANUAL REVIEW: Item command may still have raw NBT tags that need converting to components. Use https://misode.github.io/nbt2components to convert. Line: item replace block ~ ~ ~ container.4 with barrier{CustomModelData:8362001,nucleus:{illegal_item:1b},jolted:{alloy_forge_timer:1b},display:{Name:'{"translate":"ui.jolted.alloy_forge.timer","color":"white"}'}}
 
@@ -1559,6 +1595,126 @@ JSON input: [
 
   FILE: data\jolted\functions\technical\join_message.mcfunction
   REVIEW: Text components changed from JSON strings to SNBT in 1.21.5. e.g. '{"text":"Hello"}' → '{text:"Hello"}'. Line: tellraw @s [{"translate":"pack.nucleus.additions.2","color":"#bdc4bb","with":[{"translate":"jolted.tooltip","font":"jolted:tooltip","color":"white","italic":false,"with":[{"translate":"pack.jolted","font":"minecraft:default","color":"#ffae17","italic":false}]},{"text":"0.1.2"},{"translate":"pack.nucleus.addition.commands","color":"#faef8c","clickEvent":{"action":"run_command","value":"/function jolted:commands/menu"},"hoverEvent":{"action":"show_text","contents":[{"text":"/function jolted:commands/menu"}]}},{"translate":"pack.nucleus.addition.wiki","color":"#faef8c","clickEvent":{"action":"open_url","value":"https://nevermore.wiki.gg/"}}]}]
+
+  FILE: data\jolted\loot_tables\entities\copper_golem.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\items\alloy_forge.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\items\anirrum_pistol.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\items\assembly_table.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\items\coin_press.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\items\cunife_compass.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\items\cunife_ingot.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\items\cunife_shotgun.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\items\electrum_ingot.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\items\electrum_springun_unused.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\items\golden_revolver.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\items\grinding_mill.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\items\iron_bullet.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\items\iron_pistol.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\items\liquid_tank.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\items\pigsteel_ingot.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\items\pigsteel_rifle.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\items\rose_gold_axe.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\items\rose_gold_hoe.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\items\rose_gold_ingot.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\items\rose_gold_pickaxe.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\items\rose_gold_shovel.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\items\rose_gold_sword.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\items\rubrum_ingot.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\items\speaker.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\items\wrecker.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\technical\items\coin.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\technical\items\coin.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\technical\items\coin.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\technical\items\coin.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\technical\items\coin.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\technical\items\coin.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\technical\items\coin.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\technical\items\coin.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\technical\items\coin.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\technical\items\coin.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\technical\items\coin.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\technical\items\coin.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\technical\items\coin.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\jolted\loot_tables\technical\items\coin.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
 
   FILE: data\manic\functions\block\malefactor_nest\player\softlock\enable.mcfunction
   REVIEW: Text components changed from JSON strings to SNBT in 1.21.5. e.g. '{"text":"Hello"}' → '{text:"Hello"}'. Line: tellraw @s {"translate":"ui.manic.stuck","color":"#106050","with":[[{"text":"\ua000","font":"manic:tooltip","color":"white"}," ",{"translate":"pack.manic","bold":true,"color":"#106050","font":"minecraft:default"},{"font":"minecraft:default","text":" >>","color":"#86a697"}],{"translate":"ui.manic.stuck.link","color":"#7cc17c","underlined":true,"clickEvent":{"action":"run_command","value":"/trigger manic.exit_maze set 1"}}]}
@@ -3396,6 +3552,528 @@ JSON input: [
   FILE: data\manic\functions\technical\join_message.mcfunction
   REVIEW: Text components changed from JSON strings to SNBT in 1.21.5. e.g. '{"text":"Hello"}' → '{text:"Hello"}'. Line: tellraw @s [{"translate":"pack.nucleus.additions.3","color":"#bdc4bb","with":[{"translate":"manic.tooltip","font":"manic:tooltip","color":"white","italic":false,"with":[{"translate":"pack.manic","font":"minecraft:default","color":"#106050","italic":false}]},{"text":"1.2.2"},{"translate":"pack.nucleus.addition.commands","color":"#86a697","clickEvent":{"action":"run_command","value":"/function manic:commands/menu"},"hoverEvent":{"action":"show_text","contents":[{"text":"/function manic:commands/menu"}]}},{"translate":"pack.nucleus.addition.settings","color":"#86a697","clickEvent":{"action":"run_command","value":"/trigger manic.settings"},"hoverEvent":{"action":"show_text","contents":[{"text":"/trigger manic.settings"}]}},{"translate":"pack.nucleus.addition.wiki","color":"#86a697","clickEvent":{"action":"open_url","value":"https://nevermore.wiki.gg/"}}]}]
 
+  FILE: data\manic\loot_tables\chests\mausoleum\prison.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\entities\corpsecreep.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\entities\eidolon.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\entities\flagellant.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\entities\grinn.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\entities\heretic.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\entities\insomniac.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\entities\lockjaw.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\entities\mirage.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\entities\necromorph.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\entities\paracusia.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\entities\piglin_monk.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\entities\revenant.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\entities\siren.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\entities\sorrowhead.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\entities\spook.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\entities\zealot.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\entities\zombee.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\anima_shackles.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\anirrum_altar\1_charge.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\anirrum_altar\2_charges.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\anirrum_altar\3_charges.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\anirrum_altar.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\anirrum_axe.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\anirrum_boots.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\anirrum_chestplate.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\anirrum_helmet.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\anirrum_hoe.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\anirrum_ingot.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\anirrum_lantern.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\anirrum_leggings.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\anirrum_pickaxe.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\anirrum_podium.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\anirrum_shovel.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\anirrum_sword.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\blackstone_stalker.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\blight_mold.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\brainy_corpsebulb_flesh.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\charonite_axe.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\charonite_boots.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\charonite_chestplate.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\charonite_helmet.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\charonite_hoe.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\charonite_ingot.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\charonite_leggings.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\charonite_pickaxe.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\charonite_shovel.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\charonite_sword.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\corpsebloom_seeds\fertile.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\corpsebloom_seeds\sappy.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\corpsebloom_seeds\wilted.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\corpsebloom_seeds.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\corpsebulb_flesh.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\corpsebulb_stem\dead.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\corpsebulb_stem.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\corpseflute\cage.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\corpseflute\city.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\corpseflute\cloud.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\corpseflute\depth.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\corpseflute\membrane.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\corpseflute\ruse.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\corpsegourd_seeds.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\corpsepitcher_pod.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\corpsethorn_tuna.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\corpse_sap_bottle.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\deepslate_altar.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\deepslate_podium.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\disc_fragment_lull.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\eerie_corpsebulb_flesh.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\eerie_idol.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\elderskin.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\elderskin_claymore.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\elderskin_cleaver.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\elderskin_greatbow.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\elderskin_inlay.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\elderskin_mattock.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\elderskin_scythe.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\elderskin_spade.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\eldritch_sigil\enchantment\bane_of_arthropods.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\eldritch_sigil\enchantment\efficiency.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\eldritch_sigil\enchantment\fire_aspect.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\eldritch_sigil\enchantment\fortune.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\eldritch_sigil\enchantment\knockback.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\eldritch_sigil\enchantment\looting.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\eldritch_sigil\enchantment\power.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\eldritch_sigil\enchantment\punch.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\eldritch_sigil\enchantment\sharpness.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\eldritch_sigil\enchantment\smite.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\eldritch_sigil\enchantment\sweeping.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\eldritch_sigil\enchantment\unbreaking.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\eldritch_sigil\imbuement\arcane.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\eldritch_sigil\imbuement\heavy.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\eldritch_sigil\imbuement\honed.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\eldritch_sigil\imbuement\regal.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\eldritch_sigil.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\gate_trap.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\ghastly_corpsebulb_flesh.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\gilded_seeker.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\gooey_gelatin.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\grimoire.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\grimstone_chunk.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\grimstone_column.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\grimstone_compass.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\grim_chasm.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\grim_explorer_map.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\grim_quill.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\grim_rune\blossom.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\grim_rune\crimson.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\grim_rune\flood.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\grim_rune\frost.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\grim_rune\gold.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\grim_rune\occult.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\grim_rune\oil.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\grim_rune\silver.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\grim_rune\smolder.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\grim_rune\soul.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\grim_rune\void.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\grim_rune\wild.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\grim_rune.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\horror_chunk.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\horror_crossbow.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\horror_seeker.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\horror_ward.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\lysosome.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\mad_banner.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\melon_pop.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\moonstone.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\music_disc_7.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\music_disc_ad_nowise.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\music_disc_lull.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\music_disc_respite.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\necroplasm.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\necrotic_corpsebulb_flesh.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\nightmare_pendant.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\occult_explorer_map.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\occult_veil\heretic.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\occult_veil\zealot.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\oozing_nucleus.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\potion_of_clairvoyance\enhanced.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\potion_of_clairvoyance.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\potion_of_torment\enhanced.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\potion_of_torment.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\pumpkin_pop.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\reticulum.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\sanctuary_explorer_map.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\spectral_gelatin.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\spike_trap.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\sunstone.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\suspicious_soul_sand\mausoleum.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\suspicious_soul_sand\occult_idol\desert.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\suspicious_soul_sand\occult_idol\grassy.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\suspicious_soul_sand\occult_idol\snowy.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\suspicious_soul_sand\occult_idol\treasure.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\suspicious_soul_sand\occult_refuge.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\suspicious_soul_sand\piglin_monk.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\suspicious_soul_sand\sepulcher.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\suspicious_soul_sand.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\thick_gelatin.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\vacuuole.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\viscous_corpsebulb_flesh.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\void_chasm.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\wartspore_charm.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\wet_gelatin.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\wispy_gelatin.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\wretched_stinger.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\items\writhing_eye.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\technical\gilded_seeker_map.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\technical\items\anima_shackles.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\technical\items\map\grim_explorer_map.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\technical\items\map\occult_explorer_map.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\technical\items\map\sanctuary_explorer_map.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\manic\loot_tables\technical\items\set_gilded_seeker.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\minecraft\loot_tables\entities\cave_spider.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\minecraft\loot_tables\entities\spider.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
   FILE: data\monster_roster\functions\commands\menu.mcfunction
   REVIEW: Text components changed from JSON strings to SNBT in 1.21.5. e.g. '{"text":"Hello"}' → '{text:"Hello"}'. Line: tellraw @s ["\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",{"text":"\ua000","font":"monster_roster:tooltip","color":"white"}," ",{"translate":"pack.monster_roster","bold":true,"color":"#802070"},{"text":" >> ","color":"#a1829c"},{"translate":"settings.nucleus.title","color":"#e88bd4"},"\n",{"translate":"menu.nucleus.return","italic": true,"color":"#a1829c","clickEvent":{"action":"run_command","value":"/function nucleus:menu"}},"\n"]
 
@@ -3411,6 +4089,36 @@ JSON input: [
   FILE: data\monster_roster\functions\technical\join_message.mcfunction
   REVIEW: Text components changed from JSON strings to SNBT in 1.21.5. e.g. '{"text":"Hello"}' → '{text:"Hello"}'. Line: tellraw @s [{"translate":"pack.nucleus.additions.2","color":"#bdc4bb","with":[{"translate":"monster_roster.tooltip","font":"monster_roster:tooltip","color":"white","italic":false,"with":[{"translate":"pack.monster_roster","font":"minecraft:default","color":"#802070","italic":false}]},{"text":"0.1.1"},{"translate":"pack.nucleus.addition.commands","color":"#e88bd4","clickEvent":{"action":"run_command","value":"/function monster_roster:commands/menu"},"hoverEvent":{"action":"show_text","contents":[{"text":"/function monster_roster:commands/menu"}]}},{"translate":"pack.nucleus.addition.wiki","color":"#e88bd4","clickEvent":{"action":"open_url","value":"https://nevermore.wiki.gg/"}}]}]
 
+  FILE: data\monster_roster\loot_tables\entities\armantis.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\monster_roster\loot_tables\items\armantis_scythe\ghost.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\monster_roster\loot_tables\items\armantis_scythe\goldleaf.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\monster_roster\loot_tables\items\armantis_scythe\monarch.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\monster_roster\loot_tables\items\armantis_scythe\mourning.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\monster_roster\loot_tables\items\armantis_scythe\orchid.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\monster_roster\loot_tables\items\armantis_scythe\peacock.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\monster_roster\loot_tables\items\armantis_scythe\wild.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\monster_roster\loot_tables\items\burnt_grub.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\monster_roster\loot_tables\items\grub.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
   FILE: data\nucleus\functions\entity\iron_golem.mcfunction
   REMOVED entity NBT field 'AngerTime' — use 'anger_end_time' (tick timestamp) instead. Line: execute if score #iron_golem_temp nucleus.dummy matches 1 run data modify entity @s AngerTime set value 90
 
@@ -3419,6 +4127,9 @@ JSON input: [
 
   FILE: data\nucleus\functions\technical\load.mcfunction
   REVIEW: Text components changed from JSON strings to SNBT in 1.21.5. e.g. '{"text":"Hello"}' → '{text:"Hello"}'. Line: tellraw @a[predicate=nucleus:entity/show_debug_message] [{"translate":"debug.prefix","color":"#78f542","bold":true},{"text":" ","bold":false},{"text":"Reloaded Nucleus","color":"white","bold":false}]
+
+  FILE: data\nucleus\loot_tables\trader_mainhand.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
 
   FILE: data\sanguine\functions\block\noxious_gut\digest\bottom\main.mcfunction
   MANUAL REVIEW: Item command may still have raw NBT tags that need converting to components. Use https://misode.github.io/nbt2components to convert. Line: item replace entity @s container.0 with dropper{CustomModelData:8361014}
@@ -3690,6 +4401,318 @@ JSON input: [
   FILE: data\sanguine\functions\technical\join_message.mcfunction
   REVIEW: Text components changed from JSON strings to SNBT in 1.21.5. e.g. '{"text":"Hello"}' → '{text:"Hello"}'. Line: tellraw @s [{"translate":"pack.nucleus.additions.2","color":"#bdc4bb","with":[{"translate":"sanguine.tooltip","font":"sanguine:tooltip","color":"white","italic":false,"with":[{"translate":"pack.sanguine","font":"minecraft:default","color":"#880f0f","italic":false}]},{"text":"0.5.2"},{"translate":"pack.nucleus.addition.commands","color":"#ed6b61","clickEvent":{"action":"run_command","value":"/function sanguine:commands/menu"},"hoverEvent":{"action":"show_text","contents":[{"text":"/function sanguine:commands/menu"}]}},{"translate":"pack.nucleus.addition.wiki","color":"#ed6b61","clickEvent":{"action":"open_url","value":"https://nevermore.wiki.gg/"}}]}]
 
+  FILE: data\sanguine\loot_tables\entities\anemone.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\entities\bruiser.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\entities\butcher\unhorned.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\entities\carrion.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\entities\chupacabra.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\entities\gore_skeleton.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\entities\gore_zombie.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\entities\grub.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\entities\gurgle.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\entities\maul.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\entities\offal.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\entities\reaper.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\entities\scavenger.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\entities\unborn.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\entities\vermin.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\entities\watchman.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\bile.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\binding_veins.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\bloody_fragment.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\blood_binding\blister.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\blood_binding\blood_barrier.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\blood_binding\blood_deviant.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\blood_binding\glass_heart.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\blood_binding\gory_glory.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\blood_binding\heritage.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\blood_binding\hungry_soul.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\blood_binding\punished_heart.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\blood_binding\selfish_heart.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\blood_binding\soul_shriek.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\blood_binding\swift_strike.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\blood_binding\tough_skin.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\blood_binding\venom_tongue.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\blood_binding.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\blood_bottle.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\blood_well.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\bone_needle.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\butcher_horn.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\butcher_skull.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\chevon.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\chevon_jerky.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\claw_trap\bloody.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\claw_trap\cracked.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\claw_trap.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\crimson_credence.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\crimson_shrine.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\drying_rack.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\effigy.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\flesh_jerky.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\flesh_pylon.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\flesh_tuner.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\gore_flesh.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\gut_bundle\black.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\gut_bundle\blue.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\gut_bundle\brown.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\gut_bundle\cyan.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\gut_bundle\gray.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\gut_bundle\green.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\gut_bundle\light_blue.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\gut_bundle\light_gray.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\gut_bundle\lime.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\gut_bundle\magenta.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\gut_bundle\orange.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\gut_bundle\pink.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\gut_bundle\purple.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\gut_bundle\red.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\gut_bundle\toxic_pus.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\gut_bundle\white.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\gut_bundle\yellow.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\inner_orb.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\lingering_potion_of_recklessness\enhanced.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\lingering_potion_of_recklessness\extended.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\lingering_potion_of_recklessness.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\living_flesh.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\meat_paste.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\music_disc_bloodletting.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\nail_bat.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\noxious_gut.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\potion_of_recklessness\enhanced.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\potion_of_recklessness\extended.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\potion_of_recklessness.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\rusty_nail.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\sacrificial_knife.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\sanguine_chalice.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\sanguine_urn.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\scarred_hide.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\splash_potion_of_recklessness\enhanced.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\splash_potion_of_recklessness\extended.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\splash_potion_of_recklessness.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\toxic_pus.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\urban_explorer_map.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\vile_viscus.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\items\warped_credence.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\technical\map\urban_explorer_map.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\technical\xp_drop.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\technical\xp_drop.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\technical\xp_drop.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\technical\xp_drop.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\technical\xp_drop.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\technical\xp_drop.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\technical\xp_drop.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\technical\xp_drop.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\technical\xp_drop.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\technical\xp_drop.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
+  FILE: data\sanguine\loot_tables\technical\xp_drop.json
+  MANUAL: loot function 'set_nbt' renamed to 'set_components' and uses component format. Manual conversion of 'tag' field required.
+
 --- AUTOMATIC CHANGES APPLIED -------------------------------------
   data\far_reaches\advancements\technical\item_used_on_block\bonemeal_sapling.json
     * Folder rename: 'advancements' → 'advancement'
@@ -3744,6 +4767,18 @@ JSON input: [
 
   data\far_reaches\predicates\large_jungle_sapling.json
     * Folder rename: 'predicates' → 'predicate'
+
+  data\far_reaches\worldgen\configured_feature\terrain\granite_boulder.json
+    * Worldgen feature type: minecraft:forest_rock → minecraft:block_blob
+    * block_blob (ex-forest_rock): added placeholder 'can_place_on' — REVIEW block list
+
+  data\far_reaches\worldgen\configured_feature\terrain\mossy_cobblestone_boulder.json
+    * Worldgen feature type: minecraft:forest_rock → minecraft:block_blob
+    * block_blob (ex-forest_rock): added placeholder 'can_place_on' — REVIEW block list
+
+  data\far_reaches\worldgen\configured_feature\terrain\stone_boulder.json
+    * Worldgen feature type: minecraft:forest_rock → minecraft:block_blob
+    * block_blob (ex-forest_rock): added placeholder 'can_place_on' — REVIEW block list
 
   data\jolted\advancements\recipes\craft\assembly_table.json
     * Folder rename: 'advancements' → 'advancement'
@@ -4965,6 +6000,10 @@ JSON input: [
 
   data\jolted\loot_tables\items\pigsteel_rifle.json
     * Folder rename: 'loot_tables' → 'loot_table'
+    * loot set_attributes: removed deprecated 'name' field
+    * loot set_attributes operation: addition → add_value
+    * loot set_attributes: removed deprecated 'name' field
+    * loot set_attributes operation: addition → add_value
 
   data\jolted\loot_tables\items\rose_gold_axe.json
     * Folder rename: 'loot_tables' → 'loot_table'
@@ -11517,6 +12556,10 @@ JSON input: [
 
   data\manic\loot_tables\items\elderskin_scythe.json
     * Folder rename: 'loot_tables' → 'loot_table'
+    * loot set_attributes: removed deprecated 'name' field
+    * loot set_attributes operation: addition → add_value
+    * loot set_attributes: removed deprecated 'name' field
+    * loot set_attributes operation: addition → add_value
 
   data\manic\loot_tables\items\elderskin_spade.json
     * Folder rename: 'loot_tables' → 'loot_table'
@@ -13464,24 +14507,52 @@ JSON input: [
 
   data\monster_roster\loot_tables\items\armantis_scythe\ghost.json
     * Folder rename: 'loot_tables' → 'loot_table'
+    * loot set_attributes: removed deprecated 'name' field
+    * loot set_attributes operation: addition → add_value
+    * loot set_attributes: removed deprecated 'name' field
+    * loot set_attributes operation: addition → add_value
 
   data\monster_roster\loot_tables\items\armantis_scythe\goldleaf.json
     * Folder rename: 'loot_tables' → 'loot_table'
+    * loot set_attributes: removed deprecated 'name' field
+    * loot set_attributes operation: addition → add_value
+    * loot set_attributes: removed deprecated 'name' field
+    * loot set_attributes operation: addition → add_value
 
   data\monster_roster\loot_tables\items\armantis_scythe\monarch.json
     * Folder rename: 'loot_tables' → 'loot_table'
+    * loot set_attributes: removed deprecated 'name' field
+    * loot set_attributes operation: addition → add_value
+    * loot set_attributes: removed deprecated 'name' field
+    * loot set_attributes operation: addition → add_value
 
   data\monster_roster\loot_tables\items\armantis_scythe\mourning.json
     * Folder rename: 'loot_tables' → 'loot_table'
+    * loot set_attributes: removed deprecated 'name' field
+    * loot set_attributes operation: addition → add_value
+    * loot set_attributes: removed deprecated 'name' field
+    * loot set_attributes operation: addition → add_value
 
   data\monster_roster\loot_tables\items\armantis_scythe\orchid.json
     * Folder rename: 'loot_tables' → 'loot_table'
+    * loot set_attributes: removed deprecated 'name' field
+    * loot set_attributes operation: addition → add_value
+    * loot set_attributes: removed deprecated 'name' field
+    * loot set_attributes operation: addition → add_value
 
   data\monster_roster\loot_tables\items\armantis_scythe\peacock.json
     * Folder rename: 'loot_tables' → 'loot_table'
+    * loot set_attributes: removed deprecated 'name' field
+    * loot set_attributes operation: addition → add_value
+    * loot set_attributes: removed deprecated 'name' field
+    * loot set_attributes operation: addition → add_value
 
   data\monster_roster\loot_tables\items\armantis_scythe\wild.json
     * Folder rename: 'loot_tables' → 'loot_table'
+    * loot set_attributes: removed deprecated 'name' field
+    * loot set_attributes operation: addition → add_value
+    * loot set_attributes: removed deprecated 'name' field
+    * loot set_attributes operation: addition → add_value
 
   data\monster_roster\loot_tables\items\burnt_grub.json
     * Folder rename: 'loot_tables' → 'loot_table'
@@ -14552,6 +15623,7 @@ JSON input: [
 
   data\nucleus\predicates\world\wandering_trader_night.json
     * Folder rename: 'predicates' → 'predicate'
+    * time_check predicate: added required 'clock' = minecraft:overworld
 
   data\nucleus\tags\functions\entity_processing.json
     * Folder rename: 'functions' → 'function'
@@ -17833,6 +18905,10 @@ JSON input: [
 
   data\sanguine\loot_tables\items\butcher_skull.json
     * Folder rename: 'loot_tables' → 'loot_table'
+    * loot set_attributes: removed deprecated 'name' field
+    * loot set_attributes operation: multiply_base → add_multiplied_base
+    * loot set_attributes: removed deprecated 'name' field
+    * loot set_attributes operation: addition → add_value
 
   data\sanguine\loot_tables\items\chevon.json
     * Folder rename: 'loot_tables' → 'loot_table'
@@ -17947,6 +19023,10 @@ JSON input: [
 
   data\sanguine\loot_tables\items\nail_bat.json
     * Folder rename: 'loot_tables' → 'loot_table'
+    * loot set_attributes: removed deprecated 'name' field
+    * loot set_attributes operation: addition → add_value
+    * loot set_attributes: removed deprecated 'name' field
+    * loot set_attributes operation: addition → add_value
 
   data\sanguine\loot_tables\items\noxious_gut.json
     * Folder rename: 'loot_tables' → 'loot_table'
@@ -17965,6 +19045,10 @@ JSON input: [
 
   data\sanguine\loot_tables\items\sacrificial_knife.json
     * Folder rename: 'loot_tables' → 'loot_table'
+    * loot set_attributes: removed deprecated 'name' field
+    * loot set_attributes operation: addition → add_value
+    * loot set_attributes: removed deprecated 'name' field
+    * loot set_attributes operation: addition → add_value
 
   data\sanguine\loot_tables\items\sanguine_chalice.json
     * Folder rename: 'loot_tables' → 'loot_table'
@@ -18515,6 +19599,9 @@ JSON input: [
     * Updated pack format from 26 to [101, 1] (26.1.2 style min_format/max_format)
 
 --- NOTES ---------------------------------------------------------
+  data\jolted\loot_tables\technical\items\liquid_tank_fluid.json: REVIEW: stepping_on entity predicate now only evaluates true if entity is on ground (1.21+).
+  data\manic\loot_tables\entities\corpsecreep.json: REVIEW: stepping_on entity predicate now only evaluates true if entity is on ground (1.21+).
+  data\manic\loot_tables\technical\blocks\corpsebulb.json: REVIEW: stepping_on entity predicate now only evaluates true if entity is on ground (1.21+).
   data\manic\structures\mausoleum\bottom\central.nbt: Structure NBT copied — Minecraft will upgrade NBT format on first load.
   data\manic\structures\mausoleum\bottom\hallway0.nbt: Structure NBT copied — Minecraft will upgrade NBT format on first load.
   data\manic\structures\mausoleum\bottom\hallway0b.nbt: Structure NBT copied — Minecraft will upgrade NBT format on first load.
@@ -18699,6 +19786,37 @@ JSON input: [
   data\manic\structures\occult_refuge\interior\maze_entry.nbt: Structure NBT copied — Minecraft will upgrade NBT format on first load.
   data\manic\structures\occult_refuge\interior\nest.nbt: Structure NBT copied — Minecraft will upgrade NBT format on first load.
   data\manic\structures\sepulcher\sepulcher0.nbt: Structure NBT copied — Minecraft will upgrade NBT format on first load.
+  data\minecraft\loot_tables\entities\cave_spider.json: REVIEW: stepping_on entity predicate now only evaluates true if entity is on ground (1.21+).
+  data\minecraft\loot_tables\entities\silverfish.json: REVIEW: stepping_on entity predicate now only evaluates true if entity is on ground (1.21+).
+  data\minecraft\loot_tables\entities\spider.json: REVIEW: stepping_on entity predicate now only evaluates true if entity is on ground (1.21+).
+  data\monster_roster\loot_tables\entities\armantis.json: REVIEW: stepping_on entity predicate now only evaluates true if entity is on ground (1.21+).
+  data\monster_roster\loot_tables\entities\armantis.json: REVIEW: stepping_on entity predicate now only evaluates true if entity is on ground (1.21+).
+  data\monster_roster\loot_tables\entities\armantis.json: REVIEW: stepping_on entity predicate now only evaluates true if entity is on ground (1.21+).
+  data\monster_roster\loot_tables\entities\armantis.json: REVIEW: stepping_on entity predicate now only evaluates true if entity is on ground (1.21+).
+  data\monster_roster\loot_tables\entities\armantis.json: REVIEW: stepping_on entity predicate now only evaluates true if entity is on ground (1.21+).
+  data\monster_roster\loot_tables\entities\armantis.json: REVIEW: stepping_on entity predicate now only evaluates true if entity is on ground (1.21+).
+  data\monster_roster\loot_tables\entities\armantis.json: REVIEW: stepping_on entity predicate now only evaluates true if entity is on ground (1.21+).
+  data\monster_roster\loot_tables\entities\armantis.json: REVIEW: stepping_on entity predicate now only evaluates true if entity is on ground (1.21+).
+  data\nucleus\loot_tables\vehicle.json: REVIEW: stepping_on entity predicate now only evaluates true if entity is on ground (1.21+).
+  data\nucleus\loot_tables\vehicle.json: REVIEW: stepping_on entity predicate now only evaluates true if entity is on ground (1.21+).
+  data\nucleus\loot_tables\vehicle.json: REVIEW: stepping_on entity predicate now only evaluates true if entity is on ground (1.21+).
+  data\nucleus\loot_tables\vehicle.json: REVIEW: stepping_on entity predicate now only evaluates true if entity is on ground (1.21+).
+  data\nucleus\loot_tables\vehicle.json: REVIEW: stepping_on entity predicate now only evaluates true if entity is on ground (1.21+).
+  data\nucleus\loot_tables\vehicle.json: REVIEW: stepping_on entity predicate now only evaluates true if entity is on ground (1.21+).
+  data\nucleus\loot_tables\vehicle.json: REVIEW: stepping_on entity predicate now only evaluates true if entity is on ground (1.21+).
+  data\nucleus\loot_tables\vehicle.json: REVIEW: stepping_on entity predicate now only evaluates true if entity is on ground (1.21+).
+  data\nucleus\loot_tables\vehicle.json: REVIEW: stepping_on entity predicate now only evaluates true if entity is on ground (1.21+).
+  data\nucleus\loot_tables\vehicle.json: REVIEW: stepping_on entity predicate now only evaluates true if entity is on ground (1.21+).
+  data\nucleus\loot_tables\vehicle.json: REVIEW: stepping_on entity predicate now only evaluates true if entity is on ground (1.21+).
+  data\nucleus\loot_tables\vehicle.json: REVIEW: stepping_on entity predicate now only evaluates true if entity is on ground (1.21+).
+  data\nucleus\loot_tables\vehicle.json: REVIEW: stepping_on entity predicate now only evaluates true if entity is on ground (1.21+).
+  data\nucleus\loot_tables\vehicle.json: REVIEW: stepping_on entity predicate now only evaluates true if entity is on ground (1.21+).
+  data\nucleus\loot_tables\vehicle.json: REVIEW: stepping_on entity predicate now only evaluates true if entity is on ground (1.21+).
+  data\nucleus\loot_tables\vehicle.json: REVIEW: stepping_on entity predicate now only evaluates true if entity is on ground (1.21+).
+  data\nucleus\loot_tables\vehicle.json: REVIEW: stepping_on entity predicate now only evaluates true if entity is on ground (1.21+).
+  data\nucleus\loot_tables\vehicle.json: REVIEW: stepping_on entity predicate now only evaluates true if entity is on ground (1.21+).
+  data\nucleus\loot_tables\vehicle.json: REVIEW: stepping_on entity predicate now only evaluates true if entity is on ground (1.21+).
+  data\sanguine\loot_tables\entities\reaper.json: REVIEW: stepping_on entity predicate now only evaluates true if entity is on ground (1.21+).
   data\sanguine\structures\deserted_city\buildings\armoury.nbt: Structure NBT copied — Minecraft will upgrade NBT format on first load.
   data\sanguine\structures\deserted_city\buildings\bell_tower0.nbt: Structure NBT copied — Minecraft will upgrade NBT format on first load.
   data\sanguine\structures\deserted_city\buildings\bell_tower0b.nbt: Structure NBT copied — Minecraft will upgrade NBT format on first load.
@@ -18805,52 +19923,5 @@ FOLDER RENAMES (1.21):
   predicates/  -> predicate/
   structures/  -> structure/
   tags/functions/ -> tags/function/
-
-PACK FORMAT:
-  Old: "pack_format": 26
-  New: "min_format": [101,1], "max_format": [101,1]
-
-COMMANDS (1.21.11 -- GAMERULE RENAMES):
-  All gamerules now have minecraft: prefix and snake_case names.
-  e.g. doDaylightCycle -> minecraft:advance_time
-       doMobSpawning   -> minecraft:spawn_mobs
-  INVERTED: disableElytraMovementCheck, disablePlayerMovementCheck, disableRaids
-
-COMMANDS (26.1 -- /time):
-  /time query daytime -> /time query minecraft:day
-  /time query day     -> /time query minecraft:day repetition
-  /time set/add now affects current dimension only.
-  Add 'of minecraft:overworld' if running from non-overworld context.
-
-ITEM NBT (1.20.5):
-  Item NBT tags -> data components.
-  e.g. give @p stick{CustomModelData:1}
-     -> give @p stick[custom_model_data={floats:[1.0f]}]
-  Use https://misode.github.io/nbt2components for complex conversions.
-
-TEXT COMPONENTS (1.21.5):
-  JSON strings -> SNBT format.
-  e.g. {"text":"Hello"} -> {text:'Hello'}
-
-ENTITY DATA (26.1):
-  villager.* slot -> mob.inventory.*
-  AngryAt -> angry_at
-  AngerTime removed -> anger_end_time (tick-based long)
-
-WORLDGEN (26.1):
-  forest_rock -> block_blob (needs can_place_on)
-  ice_spike   -> spike (needs state, can_place_on, can_replace)
-  flower / flower_no_bonemeal / random_patch feature types REMOVED
-
-WORLDGEN (1.21.11):
-  Biome/dimension fields -> Environment Attributes
-  See: https://minecraft.wiki/w/Environment_attribute
-
-STRUCTURES:
-  .nbt files copied as-is. Minecraft upgrades NBT on first load.
-
-MACROS:
-  Macro syntax unchanged. Review /time, /gamerule, and slot args
-  if they are passed as macro arguments.
 
 Generated by datapack-converter (1.20.4 -> 26.1.2)
